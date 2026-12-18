@@ -18,8 +18,8 @@
  */
 
 const DEFAULT_CONFIG = {
-  sni: 'example.com', // 修改为你的目标 SNI 域名
-  host: false,        // 若免流需要同时把 WS/HTTP/OBFS 的 Host 改为同域名，设为 true
+  sni: 'dm.toutiao.com', // 修改为你的目标 SNI 域名
+  host: true,        // 若免流需要同时把 WS/HTTP/OBFS 的 Host 改为同域名，设为 true
   onlyTls: true,      // 仅对启用 TLS 或原生 TLS 协议的节点生效
   skipReality: true,  // 默认跳过 Reality 节点
   include: '',        // 留空表示拉取并处理全部节点；例如: '国内|联通|移动'
